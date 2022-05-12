@@ -10,7 +10,7 @@ Para facilitar o desenvolvimento e tonar o suporte mais efetivo, é possível ut
 
 Dada a sensibilidade dessa função, o comportamento padrão da aplicação é alterado nos seguintes aspectos: 
 
-- Tarja indicativa é ativada para informar simulação em andanmento.
+- Tarja indicativa é adicionada em todas as páginas durante a navegação informando que há uma simulação em andamento.
 - Grava no relatório em PDF a indicação dos usuários envolvidos na simulação.
 
 ⬆️ [Voltar](#table-of-contents)
