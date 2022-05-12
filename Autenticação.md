@@ -20,8 +20,8 @@ Esta é a página inicial da aplicação, bem como a página padrão de redireci
 
 O processo de autenticação é disparado a partir desta página com os seguintes campos:
 
-* Usuário (obrigatório): Usuário de rede
-* Senha (obrigatório): Senha de rede
+* Usuário (obrigatório)
+* Senha (obrigatório)
 
 Se as informações solicitadas nos respectivos campos estiverem corretas, o acesso ao conteúdo restrito será liberado clicando-se no botão **Login**. A navegação será redirecionada para a ***URL*** que se tentou acessar previamente ou, se não for o caso, para a [Página Home](home)
 
