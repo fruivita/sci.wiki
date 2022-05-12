@@ -23,7 +23,7 @@ O processo de autenticação é disparado a partir desta página com os seguinte
 * Usuário (obrigatório): Usuário de rede
 * Senha (obrigatório): Senha de rede
 
-Se as informações solicitadas nos respectivos campos estiverem corretas, o acesso ao conteúdo restrito será liberado clicando-se no botão **Login**. A navegação será redirecionada para a ***URL*** que se tentou acessar previamente ou, se não for o caso, para a Página Home.
+Se as informações solicitadas nos respectivos campos estiverem corretas, o acesso ao conteúdo restrito será liberado clicando-se no botão **Login**. A navegação será redirecionada para a ***URL*** que se tentou acessar previamente ou, se não for o caso, para a [Página Home](home)
 
       <p class="py-2">Sempre que se tentar acessar esta página já estando autenticado, a navegação será redirecionada igualmente para a <a class="link" href="{{ route('restrito.home') }}">Página <span class="italic">{{ __('strings.home') }}</span></a>.</p>
 
