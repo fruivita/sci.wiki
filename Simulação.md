@@ -1,0 +1,30 @@
+# Table of Contents
+
+1. [Notes](#notes)
+2. [Pages](#pages)
+
+
+## Notes
+
+Para facilitar o desenvolvimento e tonar o suporte mais efetivo, é possível utilizar a aplicação simulando o seu uso por outra pessoa.
+
+Dada a sensibilidade dessa função, o comportamento padrão da aplicação é alterado nos seguintes aspectos: 
+
+- Tarja indicativa é ativada para informar simulação em andanmento.
+- Grava no relatório em PDF a indicação dos usuários envolvidos na simulação.
+
+⬆️ [Voltar](#table-of-contents)
+
+## Pages
+
+### Simulação de uso da aplicação
+
+A simulação é iniciada a partir desta página com o seguinte campo:
+
+* Usuário a ser simulado (obrigatório)
+
+Se as informações solicitadas nos respectivos campos estiverem corretas, o processo de simulação será iniciado, a navegação retornará à [Página home](home) e a tarja indicativa de simulação será ativada.
+
+Para finalizar a simulação, basta, na tarja indicativa, clicar no botão **Finalizar**.
+
+⬆️ [Voltar](#table-of-contents)
