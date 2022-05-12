@@ -15,7 +15,7 @@ Por sua vez, as configurações persistidas em banco podem ser alteradas por mei
 
 ## Pages
 
-### Configurações da aplicação
+### Visualizar configurações da aplicação
 
 1. Super administrador
 
@@ -24,5 +24,15 @@ O Super Administrador é o nome convencionado nesta aplicação ao usuário que 
 Esse usuário pode ser alterado, contudo, nunca suprimido, ou seja, não é possível suprimir o Super Administrador. Essa regra evita que a aplicação fique sem nenhum administrador ativo, o que limitaria as suas funcionalidades.
 
 Por fim, só é possível a existência de um único Super Administrador, razão essa da irrevogabilidade e indelegabilidade de suas permissões.
+
+⬆️ [Voltar](#table-of-contents)
+
+### Editar configurações da aplicação
+
+A alteração das configurações persistidas é feita por meio desta página.
+
+As configurações possíveis de alteração estão representadas abaixo.
+
+- Super administrador (Obrigatório)
 
 ⬆️ [Voltar](#table-of-contents)
