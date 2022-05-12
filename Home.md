@@ -1,1 +1,5 @@
-Welcome to the sci wiki!
+Esta é a página inicial da aplicação para os usuários autenticados.
+
+Ela é uma replica, em forma de **cards** e com alguns ajustes, do menu lateral.
+
+Importante notar que os links são exibidos de acordo com as permissões do usuário autenticado.
