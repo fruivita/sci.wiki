@@ -3,6 +3,7 @@
 1. [Notas iniciais](#notas-iniciais)
 2. [Lista de permissões](#lista-de-permissões)
 3. [Páginas](#páginas)
+
    1. [Permissões e perfis](#permissões-e-perfis)
    2. [Visualizar permissão](#visualizar-permissão)
    3. [Editar permissão](#editar-permissão)
