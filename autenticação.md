@@ -24,7 +24,7 @@ O processo de autenticação é disparado a partir desta página com os seguinte
 * Usuário (obrigatório)
 * Senha (obrigatório)
 
-Se as informações solicitadas nos respectivos campos estiverem corretas, o acesso ao conteúdo restrito será liberado clicando-se no botão **Login**. A navegação será redirecionada para a ***URL*** que se tentou acessar previamente ou, se não for o caso, para a [Página Home](home)
+Se as informações solicitadas nos respectivos campos estiverem corretas, o acesso ao conteúdo restrito será liberado clicando-se no botão **Login**. A navegação será redirecionada para a ***URL*** que se tentou acessar previamente ou, se não for o caso, para a [Página Home](home).
 
 Sempre que se tentar acessar esta página já estando autenticado, a navegação será redirecionada igualmente para a [Página Home](home).
 
