@@ -11,7 +11,7 @@
 
 A localidade é o nome dado, geralmente, à localização do órgão ou de sua fração para emissão do [Relatório por servidor](relatório#relatório-por-servidor).
 
-Apesar de não ser um cadastro obrigatório, é indicado fazê-lo para que o [Relatório por servidor](relatório#relatório-por-servidor) faça mais sentido.
+Apesar de não ser um cadastro obrigatório, é indicado fazê-lo para que o relatório faça mais sentido.
 
 ⬆️ [Voltar](#conteúdo)
 
