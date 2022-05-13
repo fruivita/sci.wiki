@@ -24,9 +24,9 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 
 | Funcionalidade | Permissão | Descrição |
 | --- | --- | --- |
-| Permissão  | Visualizar todas | Permissão para visualizar todas as permissões |
-| Permissão  | Visualizar uma | Permissão para visualizar as permissões individualmente |
-| Permissão  | Atualizar uma | Permissão para atualizar as permissões individualmente |
+| Permissão | Visualizar todas | Permissão para visualizar todas as permissões |
+| Permissão | Visualizar uma | Permissão para visualizar as permissões individualmente |
+| Permissão | Atualizar uma | Permissão para atualizar as permissões individualmente |
 | Perfil | Visualizar todos | Permissão para visualizar todos os perfis |
 | Perfil | Visualizar um | Permissão para visualizar os perfis individualmente |
 | Perfil | Atualizar um | Permissão para atualizar os perfis individualmente |
