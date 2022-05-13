@@ -2,6 +2,7 @@
 
 1. [Notas iniciais](#notas-iniciais)
 2. [Páginas](#páginas)
+
    1. [Visualizar configurações da aplicação](#visualizar-configurações-da-aplicação)
    2. [Editar configurações da aplicação](#editar-configurações-da-aplicação)
 
