@@ -1,15 +1,21 @@
-# Table of Contents
+# Conteúdo
 
-1. [Notes](#notes)
-2. [Permission list](#permission-list)
+1. [Notas iniciais](#notas-iniciais)
+2. [Lista de permissões](#lista-de-permissões)
+3. [Páginas](#páginas)
+   1. [Permissões e perfis](#permissões-e-perfis)
+   2. [Visualizar permissão](#visualizar-permissão)
+   3. [Editar permissão](#editar-permissão)
 
-## Notes
+## Notas iniciais
 
 As permissões são, em última análise, o que autoriza determinado usuário a acessar e/ou executar determinada ação na aplicação.
 
-## Permission list
+⬆️ [Voltar](#conteúdo)
 
-As permissões existentes são as seguintes, agrupadas pela entidade que elas estão vinculadas:
+## Lista de permissões
+
+As permissões existentes são as seguintes, agrupadas pela funcionalidade em nível macro, que elas estão vinculadas:
 
 | Entidade | Permissão | Descrição |
 | --- | --- | --- |
@@ -49,28 +55,30 @@ As permissões existentes são as seguintes, agrupadas pela entidade que elas es
 | Documentação | Atualizar uma | Permissão para atualizar registros de documentação da aplicação individualmente |
 | Documentação | Excluir uma | Permissão para excluir registros de documentação da aplicação individualmente |
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
-## Pages
+## Páginas
 
-### Visualizar configurações da aplicação
+### Permissões e perfis
 
-1. Super administrador
+Nesta página, são listadas todas as permissões e os perfis que cada uma delas está vinculada, ou seja, quais perfis que possuem determinada permissão.
 
-O Super Administrador é o nome convencionado nesta aplicação ao usuário que possui permissões ilimitadas, irrevogáveis e indelegáveis. São as duas últimas que o diferenciam do Perfil Administrador comum.
-
-Esse usuário pode ser alterado, contudo, nunca suprimido, ou seja, não é possível suprimir o Super Administrador. Essa regra evita que a aplicação fique sem nenhum administrador ativo, o que limitaria as suas funcionalidades.
-
-Por fim, só é possível a existência de um único Super Administrador, razão essa da irrevogabilidade e indelegabilidade de suas permissões.
+Além disso, são apresentados botões para visualizar com maiores detalhes determinada permissão ou para editá-la.
 
 ⬆️ [Voltar](#table-of-contents)
 
-### Editar configurações da aplicação
+### Visualizar permissão
 
-A alteração das configurações persistidas é feita por meio desta página.
+Nesta página, pode-se visualizar, com maior nível de detalhes uma permissão individualmente.
 
-As configurações possíveis de alteração estão representadas abaixo.
+⬆️ [Voltar](#table-of-contents)
 
-- Super administrador (Obrigatório)
+### Editar permissão
+
+O processo de atualização da permissão é disparado a partir desta página com os seguintes campos:
+
+- Nome (Obrigatório): Nome da permissão
+- Descrição (Opcional): Descrição da permissão
+- Perfil (Opcional): Perfis que passarão a possuir (ou não) a permissão em edição
 
 ⬆️ [Voltar](#table-of-contents)
