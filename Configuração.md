@@ -1,9 +1,9 @@
-# Table of Contents
+# Conteúdo
 
-1. [Notes](#notes)
-2. [Pages](#pages)
+1. [Notas iniciais](#notas-iniciais)
+2. [Páginas](#páginas)
 
-## Notes
+## Notas iniciais
 
 O SCI possui configurações permanentes e configurações persistidas em banco.
 
@@ -11,9 +11,9 @@ As configurações permanentes são definidas na implantação da aplicação e 
 
 Por sua vez, as configurações persistidas em banco podem ser alteradas por meio de páginas destinadas a esse fim.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
-## Pages
+## Páginas
 
 ### Visualizar configurações da aplicação
 
@@ -25,7 +25,7 @@ Esse usuário pode ser alterado, contudo, nunca suprimido, ou seja, não é poss
 
 Por fim, só é possível a existência de um único Super Administrador, razão essa da irrevogabilidade e indelegabilidade de suas permissões.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Editar configurações da aplicação
 
@@ -35,4 +35,4 @@ As configurações possíveis de alteração estão representadas abaixo.
 
 - Super administrador (Obrigatório)
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
