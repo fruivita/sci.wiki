@@ -24,10 +24,4 @@ O SCI é uma aplicação cujo dado de trabalho é a impressão. Não se presta, 
 
 O SCI foi desenvolvido para atender às demandas de contabilização de impressão da Justiça Federal do Espírito Santo. As decisões, portanto, tomadas pela equipe de desenvolvimento levaram em conta as regras de negócio desse órgão.
 
-⬆️ [Voltar](#premissas)
-
-## Premissas
-
-O SCI foi desenvolvido para atender às demandas de contabilização de impressão da Justiça Federal do Espírito Santo. As decisões, portanto, tomadas pela equipe de desenvolvimento levaram em conta as regras de negócio desse órgão.
-
-⬆️ [Voltar](#premissas)
+⬆️ [Voltar](#conteúdo)
