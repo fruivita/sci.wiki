@@ -1,10 +1,11 @@
-# Table of Contents
+# Conteúdo
 
-1. [Notes](#notes)
-2. [Pages](#pages)
+1. [Notas iniciais](#notas-iniciais)
+2. [Páginas](#páginas)
 
+   1. [Simulação de uso da aplicação](#simulação-de-uso-da-aplicação)
 
-## Notes
+## Notas iniciais
 
 Para facilitar o desenvolvimento e tonar o suporte mais efetivo, é possível utilizar a aplicação simulando o seu uso por outra pessoa.
 
@@ -13,9 +14,9 @@ Dada a sensibilidade dessa função, o comportamento padrão da aplicação é a
 - Tarja indicativa é adicionada em todas as páginas durante a navegação informando que há uma simulação em andamento.
 - Grava no relatório em PDF a indicação dos usuários envolvidos na simulação.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
-## Pages
+## Páginas
 
 ### Simulação de uso da aplicação
 
@@ -27,4 +28,4 @@ Se as informações solicitadas nos respectivos campos estiverem corretas, o pro
 
 Para finalizar a simulação, basta, na tarja indicativa, clicar no botão **Finalizar**.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
