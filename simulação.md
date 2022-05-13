@@ -9,7 +9,7 @@
 
 Para facilitar o desenvolvimento e tonar o suporte mais efetivo, é possível utilizar a aplicação simulando o seu uso por outra pessoa.
 
-Dada a sensibilidade dessa função, o comportamento padrão da aplicação é alterado nos seguintes aspectos: 
+Dada a sensibilidade dessa função, o comportamento padrão da aplicação é alterado nos seguintes aspectos:
 
 - Tarja indicativa é adicionada em todas as páginas durante a navegação informando que há uma simulação em andamento.
 - Grava no relatório em PDF a indicação dos usuários envolvidos na simulação.
@@ -22,7 +22,7 @@ Dada a sensibilidade dessa função, o comportamento padrão da aplicação é a
 
 A simulação é iniciada a partir desta página com o seguinte campo:
 
-* Usuário a ser simulado (obrigatório)
+- Usuário a ser simulado (obrigatório)
 
 Se as informações solicitadas nos respectivos campos estiverem corretas, o processo de simulação será iniciado, a navegação retornará à [Página home](home) e a tarja indicativa de simulação será ativada.
 

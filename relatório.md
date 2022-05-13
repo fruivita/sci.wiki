@@ -21,7 +21,7 @@ Em todos os casos, os relatórios podem ser visualizados no próprio navegador o
 
 Na visualização pelo navegador, é possível alterar a quantidade de resultados exibidos por página. Os valores disponíveis são: 10 (padrão), 25, 50 e 100.
 
-A data da última atualização das informações de impressão está disponível no rapapé da página. 
+A data da última atualização das informações de impressão está disponível no rapapé da página.
 
 ⬆️ [Voltar](#conteúdo)
 
@@ -107,7 +107,7 @@ Os tipos de relatórios são exibidos de acordo com as permissões do usuário a
 - Gerencial: Lotação da pessoa autenticada, bem como, caso existam, as lotações filhas.
 - Institucional: Todas as lotações do órgão.
 
-⚠️ As lotações são exibidas no relatório mesmo que o volume de impressão seja igual a zero. 
+⚠️ As lotações são exibidas no relatório mesmo que o volume de impressão seja igual a zero.
 
 ⬆️ [Voltar](#conteúdo)
 

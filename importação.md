@@ -12,7 +12,7 @@
 
 O SCI é, de maneira geral, uma aplicação para geração de relatórios. Portanto, ela não produz dados, mas sim importa e interpreta os dados produzidos por outras fontes, transformando-os em informação.
 
-Os dados são importados de duas fontes: 
+Os dados são importados de duas fontes:
 
 - Arquivo em formato ```XML``` com a estrutura corporativo do órgão
 - Arquivo ```TXT``` com o log de impressão
@@ -31,19 +31,19 @@ Para propósitos bem específicos, por meio da importação forçada de dados, �
 
 1. Estrutura Corporativa
 
-Para o pleno funcionamento deste processo, cabe ao órgão as seguintes atividades:
+    Para o pleno funcionamento deste processo, cabe ao órgão as seguintes atividades:
 
-- Informar o caminho do arquivo corporativo
-- Dar à aplicação permissão de **leitura** no caminho informado
-- Gerar, diariamente, o arquivo no formado exigido para que as alterações sofridas na estrutura sejam persistidas
+    - Informar o caminho do arquivo corporativo
+    - Dar à aplicação permissão de **leitura** no caminho informado
+    - Gerar, diariamente, o arquivo no formado exigido para que as alterações sofridas na estrutura sejam persistidas
 
 2. Log de impressão
 
-Para o pleno funcionamento deste processo, cabe ao órgão as seguintes atividades:
+    Para o pleno funcionamento deste processo, cabe ao órgão as seguintes atividades:
 
-- Informar o caminho da pasta que armazenará os arquivos de log de impressão
-- Dar à aplicação permissão de **escrita** no caminho informado
-- Gerar o arquivo no formato exigido e agrupados por dia
+    - Informar o caminho da pasta que armazenará os arquivos de log de impressão
+    - Dar à aplicação permissão de **escrita** no caminho informado
+    - Gerar o arquivo no formato exigido e agrupados por dia
 
 ⬆️ [Voltar](#conteúdo)
 
@@ -65,64 +65,64 @@ Na página de log da aplicação é possível verificar o status da solicitaçã
 
 1. Estrutura Corporativa
 
-O arquivo com a estrutura corporativa deve ser em formato ```XML``` e estruturado da seguinte forma:
+    O arquivo com a estrutura corporativa deve ser em formato ```XML``` e estruturado da seguinte forma:
 
-```xml
-<?xml version='1.0' encoding='UTF-8'?>
-<base>
-    <cargos>
-        <!-- Cargos:
-            id: integer, obrigatório e maior que 1
-            nome: string, obrigatório e tamanho entre 1 e 255
-            -->
-        <cargo id="1" nome="Cargo 1"/>
-        <cargo id="2" nome="Cargo 2"/>
-    </cargos>
-    <funcoes>
-        <!-- Funções comissionadas:
-            id: integer, obrigatório e maior que 1
-            nome: string, obrigatório e tamanho entre 1 e 255
-            -->
-        <funcao id="1" nome="Função 1"/>
-        <funcao id="2" nome="Função 2"/>
-    </funcoes>
-    <lotacoes>
-        <!-- Lotações:
-            id: integer, obrigatório e maior que 1
-            nome: string, obrigatório e tamanho entre 1 e 255
-            sigla: string, obrigatório e tamanho entre 1 e 50
-            idPai: integer, opcional, id de uma lotação existente
-            -->
-        <lotacao id="1" nome="Lotação 1" sigla="Sigla 1"/>
-        <lotacao id="2" nome="Lotação 2" sigla="Sigla 2" idPai=""/>
-        <lotacao id="3" nome="Lotação 3" sigla="Sigla 3" idPai="1"/>
-    </lotacoes>
-    <pessoas>
-        <!-- Pessoas:
-            nome: string, obrigatório e tamanho entre 1 e 255
-            sigla: string, obrigatório, usuário do LDAP Server e tamanho máximo de 20
-            cargo: integer, obrigatório, id de um dos cargos informados
-            lotacao: integer, obrigatório, id de uma das lotações informadas
-            funcaoConfianca: integer, opcional, id de uma das funções confiança informadas
-            -->
-        <pessoa id="1" nome="Pessoa 1" sigla="Sigla 1" cargo="1" lotacao="2" funcaoConfianca=""/>
-        <pessoa id="2" nome="Pessoa 2" sigla="Sigla 2" cargo="1" lotacao="2" funcaoConfianca="2"/>
-    </pessoas>
-</base>
-```
+    ```xml
+    <?xml version='1.0' encoding='UTF-8'?>
+    <base>
+        <cargos>
+            <!-- Cargos:
+                id: integer, obrigatório e maior que 1
+                nome: string, obrigatório e tamanho entre 1 e 255
+                -->
+            <cargo id="1" nome="Cargo 1"/>
+            <cargo id="2" nome="Cargo 2"/>
+        </cargos>
+        <funcoes>
+            <!-- Funções comissionadas:
+                id: integer, obrigatório e maior que 1
+                nome: string, obrigatório e tamanho entre 1 e 255
+                -->
+            <funcao id="1" nome="Função 1"/>
+            <funcao id="2" nome="Função 2"/>
+        </funcoes>
+        <lotacoes>
+            <!-- Lotações:
+                id: integer, obrigatório e maior que 1
+                nome: string, obrigatório e tamanho entre 1 e 255
+                sigla: string, obrigatório e tamanho entre 1 e 50
+                idPai: integer, opcional, id de uma lotação existente
+                -->
+            <lotacao id="1" nome="Lotação 1" sigla="Sigla 1"/>
+            <lotacao id="2" nome="Lotação 2" sigla="Sigla 2" idPai=""/>
+            <lotacao id="3" nome="Lotação 3" sigla="Sigla 3" idPai="1"/>
+        </lotacoes>
+        <pessoas>
+            <!-- Pessoas:
+                nome: string, obrigatório e tamanho entre 1 e 255
+                sigla: string, obrigatório, usuário do LDAP Server e tamanho máximo de 20
+                cargo: integer, obrigatório, id de um dos cargos informados
+                lotacao: integer, obrigatório, id de uma das lotações informadas
+                funcaoConfianca: integer, opcional, id de uma das funções confiança informadas
+                -->
+            <pessoa id="1" nome="Pessoa 1" sigla="Sigla 1" cargo="1" lotacao="2" funcaoConfianca=""/>
+            <pessoa id="2" nome="Pessoa 2" sigla="Sigla 2" cargo="1" lotacao="2" funcaoConfianca="2"/>
+        </pessoas>
+    </base>
+    ```
 
 2. Log de impressão
 
-O arquivo com o log de impressão deve registrar uma impressão por linha. Os dados devem ser separados pelo caractere ```╡``` e o arquivo deve ser no formato ```TXT```. Os dados de cada impressão devem ser registrados na seguinte sequência
+    O arquivo com o log de impressão deve registrar uma impressão por linha. Os dados devem ser separados pelo caractere ```╡``` e o arquivo deve ser no formato ```TXT```. Os dados de cada impressão devem ser registrados na seguinte sequência
 
-- Campo 1: nome do servidor - Obrigatório
-- Campo 2: data no formato ```dd/mm/aaaa``` - Obrigatório
-- Campo 3: hora no formato ```hh/mm/ss``` - Obrigatório
-- Campo 4: nome do arquivo - Facultativo
-- Campo 5: sigla do usuário - Obrigatório e Único
-- Campo 6: nome da impressora - Obrigatório
-- Campo 7: tamanho do arquivo em bytes - Facultativo
-- Campo 8: quantidade de páginas - Obrigatório
-- Campo 9: quantidade de cópias - Obrigatório
+    - Campo 1: nome do servidor - Obrigatório
+    - Campo 2: data no formato ```dd/mm/aaaa``` - Obrigatório
+    - Campo 3: hora no formato ```hh/mm/ss``` - Obrigatório
+    - Campo 4: nome do arquivo - Facultativo
+    - Campo 5: sigla do usuário - Obrigatório e Único
+    - Campo 6: nome da impressora - Obrigatório
+    - Campo 7: tamanho do arquivo em bytes - Facultativo
+    - Campo 8: quantidade de páginas - Obrigatório
+    - Campo 9: quantidade de cópias - Obrigatório
 
 ⬆️ [Voltar](#conteúdo)
