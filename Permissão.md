@@ -65,13 +65,13 @@ Nesta página, são listadas todas as permissões e os perfis que cada uma delas
 
 Além disso, são apresentados botões para visualizar com maiores detalhes determinada permissão ou para editá-la.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Visualizar permissão
 
 Nesta página, pode-se visualizar, com maior nível de detalhes uma permissão individualmente.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Editar permissão
 
@@ -81,4 +81,4 @@ O processo de atualização da permissão é disparado a partir desta página co
 - Descrição (Opcional): Descrição da permissão
 - Perfil (Opcional): Perfis que passarão a possuir (ou não) a permissão em edição
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
