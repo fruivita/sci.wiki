@@ -31,8 +31,8 @@ A exclusão ocorre diretamente nesta página e, por se tratar de operação irre
 
 O processo de atualização da localidade é disparado a partir desta página com os seguintes campos:
 
-Localidade (Obrigatório): Nome da Localidade
-Servidor (Opcional): Servidores que controlarão (ou não) a localidade em edição
+- Localidade (Obrigatório): Nome da Localidade
+- Servidor (Opcional): Servidores que controlarão (ou não) a localidade em edição
 
 ⬆️ [Voltar](#conteúdo)
 
