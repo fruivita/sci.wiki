@@ -16,6 +16,8 @@ Elas não estão ligadas diretamente a um usuário, mas sim a um perfil. O perfi
 
 Ex.: O usuário Fulano possui o perfil Administrador. O perfil Administrador, por sua vez, possui a permissão ABC. Portanto, Fulano pode executar a ação ABC.
 
+**Super Administrador** - determinado usuário que possui todas as permissões da aplicação e não está sujeito às regras de perfil/permissão, ou seja, não se trata de um perfil, mas sim de um determinado usuário. Para maiores informações, veja na [Página de configuração](configuração).
+
 ⬆️ [Voltar](#conteúdo)
 
 ## Lista de permissões
