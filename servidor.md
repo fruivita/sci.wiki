@@ -11,7 +11,7 @@
 
 Os servidores de impressão são cadastrados na aplicação exclusivamente por meio do processo de importação dos logs de impressão.
 
-É possível vincular os servidores às [Localidades](#localidade). Essa atividade é indicada para que o [Relatório por servidor](relatório#relatório-por-servidor) faça mais sentido. Contudo, não é uma operação obrigatória.
+É possível vincular os servidores às [Localidades](localidade). Essa atividade é indicada para que o [Relatório por servidor](relatório#relatório-por-servidor) faça mais sentido. Contudo, não é uma operação obrigatória.
 
 ⬆️ [Voltar](#conteúdo)
 
