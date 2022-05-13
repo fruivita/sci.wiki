@@ -17,7 +17,7 @@ A aplicação disponibiliza atualmente quatro relatórios de impressão:
 - Relatório por lotação
 - Relatório por servidor
 
-Em todos os casos, os relatórios podem ser visualizados no próprio navegador ou podem ser baixados em formato PDF.
+Em todos os casos, os relatórios podem ser visualizados no próprio navegador ou podem ser baixados em formato ```PDF```.
 
 Na visualização pelo navegador, é possível alterar a quantidade de resultados exibidos por página. Os valores disponíveis são: 10 (padrão), 25, 50 e 100.
 
@@ -57,8 +57,8 @@ Esse relatório traz o volume de impressão do órgão agrupado por impressora, 
 
 Para restringir ou trazer resultados mais específicos, os seguintes filtros estão disponíveis:
 
-- Data inicial (Obrigatório): A data inicial da pesquisa no formato dd-mm-aaaa.
-- Data final (Obrigatório): A data final da pesquisa no formato dd-mm-aaaa.
+- Data inicial (Obrigatório): A data inicial da pesquisa no formato ```dd-mm-aaaa```.
+- Data final (Obrigatório): A data final da pesquisa no formato ```dd-mm-aaaa```.
 - Impressora (Opcional): O nome (ou parte dele) da impressora.
 
 Caso não seja informado nenhum valor específico para eles, a aplicação utilizará os seguintes:
@@ -83,8 +83,8 @@ Esse relatório traz o volume de impressão do órgão agrupado pela lotação, 
 
 Para restringir ou trazer resultados mais específicos, os seguintes filtros estão disponíveis:
 
-- Data inicial (Obrigatório): A data inicial da pesquisa no formato dd-mm-aaaa.
-- Data final (Obrigatório): A data final da pesquisa no formato dd-mm-aaaa.
+- Data inicial (Obrigatório): A data inicial da pesquisa no formato ```dd-mm-aaaa```.
+- Data final (Obrigatório): A data final da pesquisa no formato ```dd-mm-aaaa```.
 - Tipo de Relatório (Obrigatório): Profundidade do relatório, isto é, lotação, gerencial ou institucional.
 
 Caso não seja informado nenhum valor específico para eles, a aplicação utilizará os seguintes:
@@ -117,8 +117,8 @@ Esse relatório traz o volume de impressão do órgão agrupado por servidor de 
 
 Para restringir ou trazer resultados mais específicos, os seguintes filtros estão disponíveis:
 
-- Data inicial (Obrigatório): A data inicial da pesquisa no formato dd-mm-aaaa.
-- Data final (Obrigatório): A data final da pesquisa no formato dd-mm-aaaa.
+- Data inicial (Obrigatório): A data inicial da pesquisa no formato ```dd-mm-aaaa```.
+- Data final (Obrigatório): A data final da pesquisa no formato ```dd-mm-aaaa```.
 
 Caso não seja informado nenhum valor específico para eles, a aplicação utilizará os seguintes:
 
