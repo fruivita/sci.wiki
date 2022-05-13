@@ -14,8 +14,8 @@ O SCI é, de maneira geral, uma aplicação para geração de relatórios. Porta
 
 Os dados são importados de duas fontes: 
 
-- Arquivo em formato ***XML*** com a estrutura corporativo do órgão
-- Arquivo ***TXT*** com o log de impressão
+- Arquivo em formato ```XML``` com a estrutura corporativo do órgão
+- Arquivo ```TXT``` com o log de impressão
 
 A aplicação, portanto, não acessa diretamente os dados em sua fonte geradora. Cabe ao órgão fornecê-los no no formato apropriado.
 
@@ -23,7 +23,7 @@ O arquivo com a estrutura corporativa é utilizado para que os relatórios possa
 
 O log de impressão também é importado diariamente, contudo ao final do processo, o arquivo de log é excluído, visto não ser mais necessário.
 
-Para propósitos bem específicos, por meio da Importação Forçada de Dados, é possível forçar a importação do arquivo com a estrutura corporativa e/ou dos arquivos de log de impressão.
+Para propósitos bem específicos, por meio da importação forçada de dados, é possível forçar a importação do arquivo com a estrutura corporativa e/ou dos arquivos de log de impressão.
 
 ⬆️ [Voltar](#conteúdo)
 
