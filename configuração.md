@@ -22,7 +22,7 @@ Por sua vez, as configurações persistidas em banco podem ser alteradas por mei
 
 1. Super administrador
 
-O Super Administrador é o nome convencionado nesta aplicação ao usuário que possui permissões ilimitadas, irrevogáveis e indelegáveis. São as duas últimas que o diferenciam do Perfil Administrador comum.
+O Super Administrador é o nome convencionado nesta aplicação ao usuário que possui permissões ilimitadas, irrevogáveis e indelegáveis. São as duas últimas que o diferenciam do [Perfil Administrador](perfil#lista-de-perfis) comum.
 
 Esse usuário pode ser alterado, contudo, nunca suprimido, ou seja, não é possível remover o Super Administrador. Essa regra evita que a aplicação fique sem nenhum administrador ativo, o que limitaria as suas funcionalidades.
 
