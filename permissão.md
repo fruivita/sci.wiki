@@ -68,7 +68,7 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 
 Nesta página, são listadas todas as permissões e os perfis que cada uma delas está vinculada, ou seja, quais perfis que possuem determinada permissão.
 
-Além disso, são apresentados botões para visualizar com maiores detalhes determinada permissão ou para editá-la.
+Além disso, são apresentados botões para visualizar em detalhes ou editar determinada permissão.
 
 ⬆️ [Voltar](#conteúdo)
 
