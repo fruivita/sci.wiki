@@ -22,7 +22,7 @@ Ex.: O usuário Fulano possui o perfil Administrador. O perfil Administrador, po
 
 As permissões existentes são as seguintes, agrupadas pela funcionalidade em nível macro, que elas estão vinculadas:
 
-| Entidade | Permissão | Descrição |
+| Funcionalidade | Permissão | Descrição |
 | --- | --- | --- |
 | Permissão  | Visualizar todas | Permissão para visualizar todas as permissões |
 | Permissão  | Visualizar uma | Permissão para visualizar as permissões individualmente |
