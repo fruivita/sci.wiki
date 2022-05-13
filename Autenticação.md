@@ -1,18 +1,18 @@
-# Table of Contents
+# Conteúdo
 
-1. [Notes](#notes)
-2. [Pages](#pages)
+1. [Notas iniciais](#notas-iniciais)
+2. [Páginas](#páginas)
 
 
-## Notes
+## Notas iniciais
 
 Todo o conteúdo da aplicação é restrito às pessoas autenticadas
 
 Além disso, após o processo de autenticação, os conteúdos são liberados dinamicamente, de acordo com os níveis de acesso da pessoa autenticada. Portanto, pessoas com privilégios distintos possuem permissões igualmente distintas.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
-## Pages
+## Páginas
 
 ### Login
 
@@ -29,4 +29,4 @@ Sempre que se tentar acessar esta página já estando autenticado, a navegação
 
 Por fim, caso as credenciais expirem por algum motivo após a autenticação, a navegação será redirecionada para esta página na primeira tentativa de acesso a algum conteúdo restrito.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
