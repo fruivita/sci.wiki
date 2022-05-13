@@ -11,6 +11,10 @@
 
 As permissões são, em última análise, o que autoriza determinado usuário a acessar e/ou executar determinada ação na aplicação.
 
+Elas não estão ligadas diretamente a um usuário, mas sim a um perfil. O perfil, por sua vez, é que possui vínculo com um usuário.
+
+Ex.: O usuário Fulano possui o perfil Administrador. O perfil Administrador, por sua vez, possui a permissão ABC. Portanto, Fulano pode executar a ação ABC.
+
 ⬆️ [Voltar](#conteúdo)
 
 ## Lista de permissões
@@ -69,7 +73,7 @@ Além disso, são apresentados botões para visualizar com maiores detalhes dete
 
 ### Visualizar permissão
 
-Nesta página, pode-se visualizar, com maior nível de detalhes uma permissão individualmente.
+Nesta página, pode-se visualizar, com maior nível de detalhes, uma permissão individualmente.
 
 ⬆️ [Voltar](#conteúdo)
 
