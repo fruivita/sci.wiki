@@ -1,7 +1,7 @@
 # Conteúdo
 
 1. [Notas de lançamento](#notas-de-lançamento)
-2. [Esclarecimentos](#esclarecimentos)premissa
+2. [Esclarecimentos](#esclarecimentos)
 3. [Premissas](#premissas)
 
 ## Notas de lançamento
