@@ -27,7 +27,7 @@ Os perfis existentes são os seguintes, ordenados do que possui o maior conjunto
 | Gestor da lotação | Perfil com acesso às funções de negócio da aplicação restritas à própria lotação. Não possui acesso às funções de administração |
 | Ordinário | Perfil com acesso apenas às funções mínimas |
 
-Nota: Super Administrador - determinado usuário que possui todas as permissões da aplicação e não está sujeito às regras de perfil/permissão. Para maiores informações, veja na [Página de configuração](configuração)
+**Super Administrador** - determinado usuário que possui todas as permissões da aplicação e não está sujeito às regras de perfil/permissão, ou seja, não se trata de um perfil, mas sim de um determinado usuário. Para maiores informações, veja na [Página de configuração](configuração).
 
 ⬆️ [Voltar](#conteúdo)
 
