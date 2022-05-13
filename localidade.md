@@ -21,7 +21,7 @@ Apesar de não ser um cadastro obrigatório, é indicado fazê-lo para que o rel
 
 Nesta página, são listadas todas as localidades e os servidores que cada uma delas está vinculada, ou seja, quais servidores de impressão são responsáveis por controlar determinada localidade.
 
-Além disso, são apresentados botões para visualizar em detalhes, editar ou excluir determinada localidade.
+Além disso, são apresentados botões para visualizar em detalhes, editar ou excluir uma localidade específica.
 
 A exclusão ocorre diretamente nesta página e, por se tratar de operação irreversível, é precedida de mensagem de confirmação.
 
