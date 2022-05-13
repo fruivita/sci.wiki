@@ -26,6 +26,6 @@ A simulação é iniciada a partir desta página com o seguinte campo:
 
 Se as informações solicitadas nos respectivos campos estiverem corretas, o processo de simulação será iniciado, a navegação retornará à [Página home](home) e a tarja indicativa de simulação será ativada.
 
-Para finalizar a simulação, basta, na tarja indicativa, clicar no botão **Finalizar**.
+Para finalizar a simulação, basta, na tarja indicativa, clicar no botão ***Finalizar***.
 
 ⬆️ [Voltar](#conteúdo)
