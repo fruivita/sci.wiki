@@ -35,3 +35,9 @@ Localidade (Obrigatório): Nome da Localidade
 Servidor (Opcional): Servidores que controlarão (ou não) a localidade em edição
 
 ⬆️ [Voltar](#conteúdo)
+
+### Visualizar localidade
+
+Nesta página, pode-se visualizar, com maior nível de detalhes, uma localidade individualmente.
+
+⬆️ [Voltar](#conteúdo)
