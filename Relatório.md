@@ -1,14 +1,14 @@
-# Table of Contents
+# Conteúdo
 
-1. [Notes](#notes)
-2. [Pages](#pages)
+1. [Notas iniciais](#notas-iniciais)
+2. [Páginas](#páginas)
 
    1. [Relatório geral de impressão](#relatório-geral-de-impressão)
    2. [Relatório por impressora](#relatório-por-impressora)
    3. [Relatório por lotação](#relatório-por-lotação)
    4. [Relatório por servidor](#relatório-por-servidor)
 
-## Notes
+## Notas iniciais
 
 A aplicação disponibiliza atualmente quatro relatórios de impressão:
 
@@ -23,9 +23,9 @@ Na visualização pelo navegador, é possível alterar a quantidade de resultado
 
 A data da última atualização das informações de impressão está disponível no rapapé da página. 
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
-## Pages
+## Páginas
 
 ### Relatório geral de impressão
 
@@ -49,7 +49,7 @@ Os dados que compõem o relatório são os seguintes:
 - Vol. de impressão: Volume de impressão de acordo com os filtros informados.
 - Impressoras usadas: Quantidade de impressoras utilizadas em cada período do agrupamento para atingir o volume de impressão do relatório.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Relatório por impressora
 
@@ -75,7 +75,7 @@ Os dados que compõem o relatório são os seguintes:
 
 ⚠️ Impressoras com volume de impressão igual a zero não são exibidas no relatório .
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Relatório por lotação
 
@@ -109,7 +109,7 @@ Os tipos de relatórios são exibidos de acordo com as permissões do usuário a
 
 ⚠️ As lotações são exibidas no relatório mesmo que o volume de impressão seja igual a zero. 
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
 
 ### Relatório por servidor
 
@@ -133,4 +133,4 @@ Os dados que compõem o relatório são os seguintes:
 - Impressoras usadas: Quantidade de impressoras utilizadas para atingir o volume de impressão do relatório.
 - Percentual: Percentual do Vol. de impressão do servidor.
 
-⬆️ [Voltar](#table-of-contents)
+⬆️ [Voltar](#conteúdo)
