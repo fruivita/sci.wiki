@@ -3,6 +3,7 @@
 [home](home) 🔹
 [autenticação](autenticação) 🔹
 [configuração](configuração) 🔹
+[delegação](delegação) 🔹
 [documentação](documentação) 🔹
 [importação](importação) 🔹
 [localidade](localidade) 🔹
@@ -10,4 +11,5 @@
 [prólogo](prólogo) 🔹
 [relatório](relatório) 🔹
 [servidor](servidor) 🔹
-[simulação](simulação)
+[simulação](simulação) 🔹
+[usuário](usuário)

@@ -14,6 +14,8 @@ Cada usuário da aplicação possui um determinado perfil. O perfil, por sua vez
 
 Ex.: O usuário Fulano possui o perfil Administrador. O perfil Administrador, por sua vez, possui a permissão ABC. Portanto, Fulano pode executar a ação ABC.
 
+Deve-se notar que as permissões de cada perfil não são estáticas, mas apenas iniciais. Por meio da [Edição dos Perfis](#editar-perfil) ou da [Edição das Permissões](permissão#editar-permissão) é possível atribuir/remover permissões de qualquer um dos perfis.
+
 ⬆️ [Voltar](#conteúdo)
 
 ## Lista de perfis
@@ -35,7 +37,7 @@ Os perfis existentes são os seguintes, ordenados do que possui o maior conjunto
 
 ### Perfis e permissões
 
-Nesta página são listadas todos os perfis e as permissões que cada um deles está vinculado, ou seja, quais permissões que possuem determinado perfil.
+Nesta página são listados todos os perfis e as permissões que cada um deles está vinculado, ou seja, quais permissões que possuem determinado perfil.
 
 Além disso, são apresentados botões para visualizar em detalhes ou editar um perfil específico.
 
