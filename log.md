@@ -17,7 +17,7 @@ Note que a aplicação está configura para armazenar apenas os logs dos último
 
 ### Logs de funcionamento da aplicação
 
-Nesta página, são exibidos os registros de determinado arquivo de log. Para alterar o arquivo em exibição, basta selecionar na lista o desejado.
+Nesta página são exibidos os registros de determinado arquivo de log. Para alterar o arquivo em exibição, basta selecionar na lista o desejado.
 
 Além disso, são apresentados botões para fazer o download do arquivo em exibição ou exclui-lo.
 

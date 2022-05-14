@@ -3,6 +3,7 @@
 [home](home) 🔹
 [autenticação](autenticação) 🔹
 [configuração](configuração) 🔹
+[documentação](documentação) 🔹
 [importação](importação) 🔹
 [localidade](localidade) 🔹
 [log](log) 🔹

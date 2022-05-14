@@ -35,7 +35,7 @@ Os perfis existentes são os seguintes, ordenados do que possui o maior conjunto
 
 ### Perfis e permissões
 
-Nesta página, são listadas todos os perfis e as permissões que cada um deles está vinculado, ou seja, quais permissões que possuem determinado perfil.
+Nesta página são listadas todos os perfis e as permissões que cada um deles está vinculado, ou seja, quais permissões que possuem determinado perfil.
 
 Além disso, são apresentados botões para visualizar em detalhes ou editar um perfil específico.
 
@@ -43,7 +43,7 @@ Além disso, são apresentados botões para visualizar em detalhes ou editar um 
 
 ### Visualizar perfil
 
-Nesta página, pode-se visualizar, com maior nível de detalhes, um perfil individualmente.
+Nesta página pode-se visualizar, com maior nível de detalhes, um perfil individualmente.
 
 ⬆️ [Voltar](#conteúdo)
 

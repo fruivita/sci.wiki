@@ -19,7 +19,7 @@ Os servidores de impressão são cadastrados na aplicação exclusivamente por m
 
 ### Servidores e localidades
 
-Nesta página, são listadas todos os servidores e as localidades que cada um deles está vinculado, ou seja, quais localidades são controladas por determinado servidor.
+Nesta página são listadas todos os servidores e as localidades que cada um deles está vinculado, ou seja, quais localidades são controladas por determinado servidor.
 
 Além disso, são apresentados botões para visualizar em detalhes ou editar um servidor específico.
 
@@ -27,7 +27,7 @@ Além disso, são apresentados botões para visualizar em detalhes ou editar um 
 
 ### Visualizar servidor
 
-Nesta página, pode-se visualizar, com maior nível de detalhes, um servidor individualmente.
+Nesta página pode-se visualizar, com maior nível de detalhes, um servidor individualmente.
 
 ⬆️ [Voltar](#conteúdo)
 

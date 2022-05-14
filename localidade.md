@@ -19,7 +19,7 @@ Apesar de não ser um cadastro obrigatório, é indicado fazê-lo para que o rel
 
 ### Localidades e servidores
 
-Nesta página, são listadas todas as localidades e os servidores que cada uma delas está vinculada, ou seja, quais servidores de impressão são responsáveis por controlar determinada localidade.
+Nesta página são listadas todas as localidades e os servidores que cada uma delas está vinculada, ou seja, quais servidores de impressão são responsáveis por controlar determinada localidade.
 
 Além disso, são apresentados botões para visualizar em detalhes, editar ou excluir uma localidade específica.
 
@@ -29,7 +29,7 @@ A exclusão ocorre diretamente nesta página e, por se tratar de operação irre
 
 ### Visualizar localidade
 
-Nesta página, pode-se visualizar, com maior nível de detalhes, uma localidade individualmente.
+Nesta página pode-se visualizar, com maior nível de detalhes, uma localidade individualmente.
 
 ⬆️ [Voltar](#conteúdo)
 

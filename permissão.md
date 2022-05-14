@@ -68,7 +68,7 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 
 ### Permissões e perfis
 
-Nesta página, são listadas todas as permissões e os perfis que cada uma delas está vinculada, ou seja, quais perfis que possuem determinada permissão.
+Nesta página são listadas todas as permissões e os perfis que cada uma delas está vinculada, ou seja, quais perfis que possuem determinada permissão.
 
 Além disso, são apresentados botões para visualizar em detalhes ou editar uma permissão específica.
 
@@ -76,7 +76,7 @@ Além disso, são apresentados botões para visualizar em detalhes ou editar uma
 
 ### Visualizar permissão
 
-Nesta página, pode-se visualizar, com maior nível de detalhes, uma permissão individualmente.
+Nesta página pode-se visualizar, com maior nível de detalhes, uma permissão individualmente.
 
 ⬆️ [Voltar](#conteúdo)
 
