@@ -25,6 +25,7 @@ Os perfis existentes são os seguintes, ordenados do que possui o maior conjunto
 | Perfil | Descrição |
 | --- | --- |
 | Administrador | Perfil com acesso a todas as operações da aplicação |
+| Gerente de Negócio | Perfil com acesso a todas as funções de negócio da aplicação, a visualizar algumas configurações administrativas e atualizar os perfis dos usuários |
 | Gestor institucional | Perfil com acesso a todas as funções de negócio da aplicação. Não possui acesso às funções de administração |
 | Gestor da lotação | Perfil com acesso às funções de negócio da aplicação restritas à própria lotação. Não possui acesso às funções de administração |
 | Ordinário | Perfil com acesso apenas às funções mínimas |
